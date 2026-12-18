@@ -1,4 +1,5 @@
 # teste
+# teste 02
 from fastapi import FastAPI
 
 app = FastAPI()
